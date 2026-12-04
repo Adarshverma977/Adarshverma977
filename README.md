@@ -76,7 +76,10 @@ A collection of projects demonstrating my skills in frontend development, full-s
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 My Portfolio</h3>
+      <h3>
+        <img src="https://api.iconify.design/lucide/panels-top-left.svg?color=%2370A5FD" width="22" height="22" align="center" />
+        My Portfolio
+      </h3>
       <p>An interactive developer portfolio showcasing my projects, technical skills, and experience through modern UI design, animations, and immersive 3D elements.</p>
       <p><strong>Stack:</strong> React · Three.js · Framer Motion · GSAP</p>
       <a href="https://github.com/Adarshverma977/My-Portfolio">View Repository →</a>
@@ -84,7 +87,10 @@ A collection of projects demonstrating my skills in frontend development, full-s
       <a href="https://my-portfolio-one-orcin-1fub96w0yk.vercel.app/">Live Demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🛍️ Shopping-Mart</h3>
+      <h3>
+        <img src="https://api.iconify.design/lucide/shopping-bag.svg?color=%2370A5FD" width="22" height="22" align="center" />
+        Shopping-Mart
+      </h3>
       <p>A full-stack e-commerce application focused on online shopping workflows, product management, and modern web application development.</p>
       <p><strong>Stack:</strong> MongoDB · Express.js · React · Node.js</p>
       <a href="https://github.com/Adarshverma977/Shopping-Mart">View Repository →</a>
@@ -92,13 +98,19 @@ A collection of projects demonstrating my skills in frontend development, full-s
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 Skillora</h3>
+      <h3>
+        <img src="https://api.iconify.design/lucide/book-open.svg?color=%2370A5FD" width="22" height="22" align="center" />
+        Skillora
+      </h3>
       <p>A student learning journal application designed to organize learning activities, manage learning entries, and track personal progress through an intuitive dashboard.</p>
       <p><strong>Stack:</strong> MongoDB · Express.js · React · Node.js</p>
       <a href="https://github.com/Adarshverma977/Skillora">View Repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 Expense Tracker</h3>
+      <h3>
+        <img src="https://api.iconify.design/lucide/wallet.svg?color=%2370A5FD" width="22" height="22" align="center" />
+        Expense Tracker
+      </h3>
       <p>A personal finance management application featuring transaction management, expense tracking, category organization, and an interactive dashboard.</p>
       <p><strong>Stack:</strong> React · JavaScript · CSS · Vite</p>
       <a href="https://github.com/Adarshverma977/expense-tracker">View Repository →</a>
@@ -106,20 +118,25 @@ A collection of projects demonstrating my skills in frontend development, full-s
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔐 AuthFlow</h3>
+      <h3>
+        <img src="https://api.iconify.design/lucide/shield-check.svg?color=%2370A5FD" width="22" height="22" align="center" />
+        AuthFlow
+      </h3>
       <p>An authentication-focused application exploring user registration, login workflows, access control, and application security concepts.</p>
       <p><strong>Stack:</strong> See repository for implementation details</p>
       <a href="https://github.com/Adarshverma977/AuthFlow">View Repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 ProofPath</h3>
+      <h3>
+        <img src="https://api.iconify.design/lucide/file-check-2.svg?color=%2370A5FD" width="22" height="22" align="center" />
+        ProofPath
+      </h3>
       <p>A frontend-only application focused on building interactive user experiences with browser-based authentication prototypes and local data persistence.</p>
       <p><strong>Stack:</strong> HTML5 · CSS3 · JavaScript · LocalStorage · GSAP</p>
       <a href="https://github.com/Adarshverma977/ProofPath">View Repository →</a>
     </td>
   </tr>
 </table>
-
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
