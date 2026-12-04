@@ -66,11 +66,12 @@ I'm a developer focused on building useful web applications and strengthening my
 
 ---
 
+
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
 
-A selection of projects showcasing my development practice across web applications, backend APIs, and interactive interfaces.
+A selection of projects showcasing my development skills across full-stack applications and interactive frontend experiences.
 
 <table>
   <tr>
@@ -81,45 +82,24 @@ A selection of projects showcasing my development practice across web applicatio
       <a href="https://github.com/Adarshverma977/TaskFlow">View Repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 LearnLog</h3>
-      <p>A learning-focused application project designed to organize learning activities and track progress.</p>
-      <p><strong>Stack:</strong> MERN Stack</p>
-      <a href="https://github.com/Adarshverma977/learnlog-mern">View Repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>🛍️ Shopping-Mart</h3>
-      <p>An e-commerce project for practicing online shopping workflows and full-stack application development.</p>
-      <p><strong>Stack:</strong> MERN Stack</p>
+      <p>A full-stack e-commerce application designed to practice online shopping workflows and modern web application development.</p>
+      <p><strong>Stack:</strong> MongoDB · Express.js · React · Node.js</p>
       <a href="https://github.com/Adarshverma977/Shopping-Mart">View Repository →</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Job Preparation AI</h3>
-      <p>A project focused on exploring AI-assisted features for job preparation.</p>
-      <p><strong>Stack:</strong> See repository for implementation details</p>
-      <a href="https://github.com/Adarshverma977/Job-Preparation-AI">View Repository →</a>
-    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🔐 AuthFlow</h3>
-      <p>An authentication-focused project for practicing user access and application security workflows.</p>
-      <p><strong>Stack:</strong> See repository for implementation details</p>
-      <a href="https://github.com/Adarshverma977/AuthFlow">View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top" align="center">
       <h3>🌐 My Portfolio</h3>
-      <p>A personal portfolio presenting my developer profile, projects, and interactive frontend work.</p>
+      <p>A personal interactive developer portfolio showcasing my profile, projects, and frontend development skills with engaging animations and 3D experiences.</p>
       <p><strong>Stack:</strong> React · Three.js · Framer Motion</p>
-      <a href="https://github.com/Adarshverma977/My-Portfolio">Repository</a>
+      <a href="https://github.com/Adarshverma977/My-Portfolio">View Repository</a>
       ·
       <a href="https://my-portfolio-one-orcin-1fub96w0yk.vercel.app/">Live Demo</a>
     </td>
   </tr>
 </table>
 
----
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
