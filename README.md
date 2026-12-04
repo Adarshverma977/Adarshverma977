@@ -135,9 +135,13 @@ A collection of projects demonstrating my skills in frontend development, full-s
   <tr>
     <td width="50%" valign="top">
       <h3>
-        <img src="https://api.iconify.design/lucide/shield-check.svg?color=%2370A5FD" width="22" height="22" align="center" />
-        AuthFlow
-      </h3>
+  <img src="https://api.iconify.design/lucide/shield-check.svg?color=%2370A5FD"
+       width="22"
+       height="22"
+       align="absmiddle"
+       style="vertical-align: middle; margin-right: 6px;" />
+  AuthFlow
+</h3>
       <p>An authentication-focused application exploring user registration, login workflows, access control, and application security concepts.</p>
       <p><strong>Stack:</strong> See repository for implementation details</p>
       <a href="https://github.com/Adarshverma977/AuthFlow">View Repository →</a>
