@@ -71,31 +71,51 @@ I'm a developer focused on building useful web applications and strengthening my
 
 ## 🚀 Featured Projects
 
-A selection of projects showcasing my development skills across full-stack applications and interactive frontend experiences.
+A collection of projects demonstrating my skills in frontend development, full-stack engineering, authentication, and interactive web applications.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗂️ TaskFlow</h3>
-      <p>A MERN stack task management application focused on task organization, status tracking, filtering, and pagination.</p>
-      <p><strong>Stack:</strong> React · Node.js · Express · MongoDB</p>
-      <a href="https://github.com/Adarshverma977/TaskFlow">View Repository →</a>
+      <h3>🌐 My Portfolio</h3>
+      <p>An interactive developer portfolio showcasing my projects, technical skills, and experience through modern UI design, animations, and immersive 3D elements.</p>
+      <p><strong>Stack:</strong> React · Three.js · Framer Motion · GSAP</p>
+      <a href="https://github.com/Adarshverma977/My-Portfolio">View Repository →</a>
+      ·
+      <a href="https://my-portfolio-one-orcin-1fub96w0yk.vercel.app/">Live Demo</a>
     </td>
     <td width="50%" valign="top">
       <h3>🛍️ Shopping-Mart</h3>
-      <p>A full-stack e-commerce application designed to practice online shopping workflows and modern web application development.</p>
+      <p>A full-stack e-commerce application focused on online shopping workflows, product management, and modern web application development.</p>
       <p><strong>Stack:</strong> MongoDB · Express.js · React · Node.js</p>
       <a href="https://github.com/Adarshverma977/Shopping-Mart">View Repository →</a>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top" align="center">
-      <h3>🌐 My Portfolio</h3>
-      <p>A personal interactive developer portfolio showcasing my profile, projects, and frontend development skills with engaging animations and 3D experiences.</p>
-      <p><strong>Stack:</strong> React · Three.js · Framer Motion</p>
-      <a href="https://github.com/Adarshverma977/My-Portfolio">View Repository</a>
-      ·
-      <a href="https://my-portfolio-one-orcin-1fub96w0yk.vercel.app/">Live Demo</a>
+    <td width="50%" valign="top">
+      <h3>📚 Skillora</h3>
+      <p>A student learning journal application designed to organize learning activities, manage learning entries, and track personal progress through an intuitive dashboard.</p>
+      <p><strong>Stack:</strong> MongoDB · Express.js · React · Node.js</p>
+      <a href="https://github.com/Adarshverma977/Skillora">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💰 Expense Tracker</h3>
+      <p>A personal finance management application featuring transaction management, expense tracking, category organization, and an interactive dashboard.</p>
+      <p><strong>Stack:</strong> React · JavaScript · CSS · Vite</p>
+      <a href="https://github.com/Adarshverma977/expense-tracker">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 AuthFlow</h3>
+      <p>An authentication-focused application exploring user registration, login workflows, access control, and application security concepts.</p>
+      <p><strong>Stack:</strong> See repository for implementation details</p>
+      <a href="https://github.com/Adarshverma977/AuthFlow">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 ProofPath</h3>
+      <p>A frontend-only application focused on building interactive user experiences with browser-based authentication prototypes and local data persistence.</p>
+      <p><strong>Stack:</strong> HTML5 · CSS3 · JavaScript · LocalStorage · GSAP</p>
+      <a href="https://github.com/Adarshverma977/ProofPath">View Repository →</a>
     </td>
   </tr>
 </table>
