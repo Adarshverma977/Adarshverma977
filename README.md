@@ -216,4 +216,23 @@ A collection of projects demonstrating my skills in frontend development, full-s
 
 ---
 
+<!-- ==================== CONNECT ==================== -->
 
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Adarshverma977">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github" alt="GitHub" />
+</a>
+<a href="https://my-portfolio-one-orcin-1fub96w0yk.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+
+<br/><br/>
+
+💬 Open to connecting with developers, sharing ideas, and learning through real-world projects.
+
+**Thanks for visiting my profile!** ⭐
+
+</div>
